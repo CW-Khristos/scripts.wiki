@@ -1,7 +1,7 @@
 **[Re-Agent](https://github.com/CW-Khristos/CW_MSI/blob/master/reagent.vbs)** - Designed to automate download and install of CW Windows Agent software.
  - **[Re-Agent Project](https://github.com/CW-Khristos/CW_MSI/projects/1)**
  - **Current Validation** : **[Validated](https://github.com/CW-Khristos/CW_MSI/issues/8)**
- - **Arguments** : 2
+ - **Arguments** : 2, Required 2
    * Customer ID - N-Central Customer ID
    * Customer Name - N-Central Customer Name
  - **Use** : 
