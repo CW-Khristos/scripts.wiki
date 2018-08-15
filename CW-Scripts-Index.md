@@ -6,8 +6,8 @@ A brief overview of each script available can be found below, as well as link to
    - (WIP) All_AV_Removal - AV Product Cleaner. (USE AT OWN RISK)
    - (WIP) [Auto_Plan](https://github.com/CW-Khristos/scripts/blob/master/auto_plan.vbs), [Project](https://github.com/CW-Khristos/scripts/projects/3), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/Auto_Plan) - Automation of protection plan setup options, not yet fully automated, integrates Re-Agent and Re-Probe, does not accept parameters.
    - AVD_Latest_Tool - Archive with NRC AV Defender Uninstall and "RunMe_AVD_Removal" script.
-   - [Re-Agent](https://github.com/CW-Khristos/CW_MSI/blob/master/reagent.vbs), [Project](https://github.com/CW-Khristos/CW_MSI/projects/1) - Automates download and install of CW Windows Agent.
-   - [Re-Probe](https://github.com/CW-Khristos/CW_MSI/blob/master/reprobe.vbs), [Project](https://github.com/CW-Khristos/CW_MSI/projects/2) - Automates download and install of CW Windows Software Probe.
+   - [Re-Agent](https://github.com/CW-Khristos/CW_MSI/blob/master/reagent.vbs), [Project](https://github.com/CW-Khristos/CW_MSI/projects/1), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/Re-Agent) - Automates download and install of CW Windows Agent.
+   - [Re-Probe](https://github.com/CW-Khristos/CW_MSI/blob/master/reprobe.vbs), [Project](https://github.com/CW-Khristos/CW_MSI/projects/2), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/Re-Probe) - Automates download and install of CW Windows Software Probe.
 
  - [MSP Backups](https://github.com/CW-Khristos/scripts/projects/1) : 
    - [LSVperm](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/LSVperm.vbs) - Update MSP Backup service logon, restricts LSV permissions.
