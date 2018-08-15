@@ -4,7 +4,7 @@ A brief overview of each script available can be found below, as well as link to
 
  - Protection Plans : 
    - (WIP) All_AV_Removal - AV Product Cleaner. (USE AT OWN RISK)
-   - (WIP) [Auto_Plan](https://github.com/CW-Khristos/scripts/blob/master/auto_plan.vbs), [Project](https://github.com/CW-Khristos/scripts/projects/3) - Automation of protection plan setup options, not yet fully automated, integrates Re-Agent and Re-Probe, does not accept parameters.
+   - (WIP) [Auto_Plan](https://github.com/CW-Khristos/scripts/blob/master/auto_plan.vbs), [Project](https://github.com/CW-Khristos/scripts/projects/3), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/Auto_Plan) - Automation of protection plan setup options, not yet fully automated, integrates Re-Agent and Re-Probe, does not accept parameters.
    - AVD_Latest_Tool - Archive with NRC AV Defender Uninstall and "RunMe_AVD_Removal" script.
    - [Re-Agent](https://github.com/CW-Khristos/CW_MSI/blob/master/reagent.vbs), [Project](https://github.com/CW-Khristos/CW_MSI/projects/1) - Automates download and install of CW Windows Agent.
    - [Re-Probe](https://github.com/CW-Khristos/CW_MSI/blob/master/reprobe.vbs), [Project](https://github.com/CW-Khristos/CW_MSI/projects/2) - Automates download and install of CW Windows Software Probe.
