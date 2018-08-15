@@ -16,7 +16,7 @@
      * Ensure script is not **blocked**;
        * If you see a button in the lower right labelled "**UnBlock**", click this button  to **unblock** the file.
      * Run **Command Prompt as Admin**
-       * Enter "**cscript.exe //nologo <path to script>\reagent.vbs "<customer id>" "<customer name>"**"
+       * Enter "**cscript.exe //nologo <path to script>\reagent.vbs "customer id" "customer name"**"
  - **Automated Functions** : 
    * Checks script version and downloads latest version, if needed
    * Downloads Windows Agent MSI install package
