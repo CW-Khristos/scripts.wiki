@@ -1,7 +1,7 @@
 **[Re-Probe](https://github.com/CW-Khristos/CW_MSI/blob/master/reprobe.vbs)** - Designed to automate download and install of CW Windows Probe software.
  - **[Re-Probe Project](https://github.com/CW-Khristos/CW_MSI/projects/2)**
  - **Current Validation** : **[Validated](https://github.com/CW-Khristos/CW_MSI/issues/6)**
- - **Arguments** : 6
+ - **Arguments** : 6, Required 6
    * Customer ID - N-Central Customer ID
    * Customer Name - N-Central Customer Name
    * Probe Type - N-Central Probe Type : Workgroup_Windows / Network_Windows
