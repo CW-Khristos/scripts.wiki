@@ -22,3 +22,4 @@
    * Stops "**Backup Service Controller**" service, updates service logon with **Username** and **Password** credentials
    * Takes ownership of **LSV Path**, removes all configured User permissions, assigns Full Control to **Username**
    * Restarts "**Backup Service Controller**" service with updated service logon.
+     * **Note** : After executing script, if the "**Backup Service Controller**" service fails to start, RMMTech likely needs the "Logon as a Service" rights, see Grant Logon as a Service
