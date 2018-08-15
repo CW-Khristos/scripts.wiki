@@ -15,7 +15,7 @@ A brief overview of each script available can be found below, as well as link to
    - [MSP_LSV](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/msp_lsv.vbs) - Uses the MSP Backup ClientTool.exe utility to export LSV settings.
    - [MSP_SSHeal](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_SSHeal.vbs) - Self-Healing script to automate recovery of MSP Backup System State backups.
    - [MSP_Update](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_Update.vbs) - Forces device to download and install latest MSP Backup Manager Client.
-   - [Set_MSPArchive](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/set_msparchive.vbs) - Configures MSP Backup Archive schedule via MSP Backup ClientTool.exe utility
+   - [Set_MSPArchive](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/set_msparchive.vbs), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/Set_MSPArchive) - Configures MSP Backup Archive schedule via MSP Backup ClientTool.exe utility
 
  - MISC : 
    - [CClutter](https://github.com/CW-Khristos/scripts/blob/master/CClutter.vbs) - Clears disk space by removing typical temp files.
