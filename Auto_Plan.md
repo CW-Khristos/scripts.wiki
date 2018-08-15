@@ -1,0 +1,24 @@
+**(WIP) [Auto_Plan](https://github.com/CW-Khristos/scripts/blob/master/auto_plan.vbs)** - Script is designed to automate / provide consistency with setup of protection plan setup options.
+ - **[Auto_Plan Project](https://github.com/CW-Khristos/scripts/projects/3)**
+ - **Current Validation** : **[Not Validated](https://github.com/CW-Khristos/scripts/issues/6)**
+ - **Arguments** : 
+   * Does not accept arguments at this time
+ - **Use** : 
+   * **(WIP) Scheduled Task** : 
+     * Create new "Scripting" scheduled task in N-Central, give the task a meaningful name
+     * Set administrative credentials if needed. Select "**Auto_Plan**" for "**Repository Item**" field.
+     * Select the devices to target for script execution, set an appropriate schedule ("**Now**" is default)
+     * Make sure to adjust "**Execution Timeout**" to 1+ hours, the script is not fully automated and will require technician interaction to configure / provide download sources / perform installation setups.
+     * Set notifications as desired and run the scheduled task. Will write output to "**C:\temp\auto_plan.txt**".
+   * **Command Prompt** : 
+     * Right-Click auto_plan.vbs, select "**Properties**"
+     * Ensure script is not **blocked**;
+       * If you see a button in the lower right labelled "**UnBlock**", click this button  to **unblock** the file.
+     * Run **Command Prompt as Admin**
+       * Enter "**cscript.exe //nologo <path to script>\auto_plan.vbs**"
+ - **Automated Functions** : 
+   * Changes power plan to High Performance
+   * Disables hibernation options
+   * Creates / updates (**Local**) RMMTech user, adding to (**Local**) Administrators group
+   * Downloads and executes installs for protection plan setup (Windows Agent, AV, Windows Probe, MSP Backup, MSP Backup Virtual Drive).
+   * Prompts reminders to enable specific services within N-Central (AV, Patching, MSP Backup LSV, MSP Backup Archives).
