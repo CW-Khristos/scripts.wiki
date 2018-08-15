@@ -18,7 +18,7 @@ A brief overview of each script available can be found below, as well as link to
    - [Set_MSPArchive](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/set_msparchive.vbs), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/Set_MSPArchive) - Configures MSP Backup Archive schedule via MSP Backup ClientTool.exe utility
 
  - MISC : 
-   - [CClutter](https://github.com/CW-Khristos/scripts/blob/master/CClutter.vbs) - Clears disk space by removing typical temp files.
+   - [CClutter](https://github.com/CW-Khristos/scripts/blob/master/CClutter.vbs), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/CClutter) - Clears disk space by removing typical temp files.
    - CSize - Calculate approx size of user "Documents" directory.
    - DrvMap - Map specified Network Share, specified Drive Letter, uses credentials.
    - Percent_Rename - Renames files / folders containing "%".
