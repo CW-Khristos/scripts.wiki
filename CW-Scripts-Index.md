@@ -10,7 +10,7 @@ A brief overview of each script available can be found below, as well as link to
    - [Re-Probe](https://github.com/CW-Khristos/CW_MSI/blob/master/reprobe.vbs), [Project](https://github.com/CW-Khristos/CW_MSI/projects/2), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/Re-Probe) - Automates download and install of CW Windows Software Probe.
 
  - [MSP Backups](https://github.com/CW-Khristos/scripts/projects/1) : 
-   - [LSVperm](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/LSVperm.vbs) - Update MSP Backup service logon, restricts LSV permissions.
+   - [LSVperm](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/LSVperm.vbs), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/LSVPerm) - Update MSP Backup service logon, restricts LSV permissions.
    - [MSP_Config](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_Config.vbs) - Allows for backend modification of MSP Backup config.ini configuration file.
    - [MSP_LSV](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/msp_lsv.vbs) - Uses the MSP Backup ClientTool.exe utility to export LSV settings.
    - [MSP_SSHeal](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_SSHeal.vbs) - Self-Healing script to automate recovery of MSP Backup System State backups.
