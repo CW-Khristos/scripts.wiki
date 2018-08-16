@@ -1,7 +1,7 @@
 **[SNMPparam](https://github.com/CW-Khristos/scripts/blob/master/SNMPparam.vbs)** - Designed to configure / monitor SNMP configurations.
  - **[SNMPparam Project](https://github.com/CW-Khristos/scripts/projects/5)**
  - **Current Validation** : **[Not Validated]**
- - **Arguments** : 
+ - **Arguments** : 3, Required 3
    * "**strMOD**" - String, Sets the script "Mode", this must be the frist argument : **clear / modify / query**
    * "**strSNMP**" - String, Sets the SNMP Community String, this must be the second argument
    * "**strTRP**" - String, Sets the SNMP Trap Agent/s, this must be the third argument, separate multiple Trap destinations with a ","
