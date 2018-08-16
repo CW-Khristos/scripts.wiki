@@ -2,7 +2,7 @@ Welcome to the scripts wiki!
 
 A brief overview of each script available can be found below, as well as link to each script's respective project and wiki (if one is currently in progress / available) : 
 
- - Protection Plans : 
+ - **Protection Plans** : 
    - (WIP) All_AV_Removal - AV Product Cleaner. (USE AT OWN RISK)
    - (WIP) [Auto_Plan](https://github.com/CW-Khristos/scripts/blob/master/auto_plan.vbs), [Project](https://github.com/CW-Khristos/scripts/projects/3), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/Auto_Plan) - Automation of protection plan setup options, not yet fully automated, integrates Re-Agent and Re-Probe, does not accept parameters.
    - AVD_Latest_Tool - Archive with NRC AV Defender Uninstall and "RunMe_AVD_Removal" script.
@@ -10,15 +10,15 @@ A brief overview of each script available can be found below, as well as link to
    - [Re-Probe](https://github.com/CW-Khristos/CW_MSI/blob/master/reprobe.vbs), [Project](https://github.com/CW-Khristos/CW_MSI/projects/2), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/Re-Probe) - Automates download and install of CW Windows Software Probe.
    - [SNMPparam](https://github.com/CW-Khristos/scripts/blob/master/SNMPparam.vbs), [Project](https://github.com/CW-Khristos/scripts/projects/5), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/SNMPparam) - Designed to configure / monitor SNMP configurations.
 
- - [MSP Backups](https://github.com/CW-Khristos/scripts/projects/1) : 
+ - **MSP Backups** : 
    - [LSVperm](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/LSVperm.vbs), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/LSVPerm) - Update MSP Backup service logon, restricts LSV permissions.
    - [MSP_Config](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_Config.vbs), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/MSP_Config) - Allows for backend modification of MSP Backup 'config.ini' configuration file.
    - [MSP_LSV](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/msp_lsv.vbs) - Uses the MSP Backup ClientTool.exe utility to export LSV settings.
-   - [MSP_SSHeal](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_SSHeal.vbs) - Self-Healing script to automate recovery of MSP Backup System State backups.
+   - [MSP_SSHeal](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_SSHeal.vbs), [Project](https://github.com/CW-Khristos/scripts/projects/1) - Self-Healing script to automate recovery of MSP Backup System State backups.
    - [MSP_Update](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_Update.vbs) - Forces device to download and install latest MSP Backup Manager Client.
    - [Set_MSPArchive](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/set_msparchive.vbs), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/Set_MSPArchive) - Configures MSP Backup Archive schedule via MSP Backup ClientTool.exe utility
 
- - MISC : 
+ - **MISC** : 
    - [CClutter](https://github.com/CW-Khristos/scripts/blob/master/CClutter.vbs), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/CClutter) - Clears disk space by removing typical temp files.
    - CSize - Calculate approx size of user "Documents" directory.
    - DrvMap - Map specified Network Share, specified Drive Letter, uses credentials.
