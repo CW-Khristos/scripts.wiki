@@ -8,6 +8,7 @@ A brief overview of each script available can be found below, as well as link to
    - AVD_Latest_Tool - Archive with NRC AV Defender Uninstall and "RunMe_AVD_Removal" script.
    - [Re-Agent](https://github.com/CW-Khristos/CW_MSI/blob/master/reagent.vbs), [Project](https://github.com/CW-Khristos/CW_MSI/projects/1), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/Re-Agent) - Automates download and install of CW Windows Agent.
    - [Re-Probe](https://github.com/CW-Khristos/CW_MSI/blob/master/reprobe.vbs), [Project](https://github.com/CW-Khristos/CW_MSI/projects/2), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/Re-Probe) - Automates download and install of CW Windows Software Probe.
+   - [SNMPparam](https://github.com/CW-Khristos/scripts/blob/master/SNMPparam.vbs), [Project](https://github.com/CW-Khristos/scripts/projects/5), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/SNMPparam) - Designed to configure / monitor SNMP configurations.
 
  - [MSP Backups](https://github.com/CW-Khristos/scripts/projects/1) : 
    - [LSVperm](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/LSVperm.vbs), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/LSVPerm) - Update MSP Backup service logon, restricts LSV permissions.
