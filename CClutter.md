@@ -20,10 +20,38 @@
  - **Automated Functions** : 
    * Attempts to delete files from targeted directories
  - **Directories Targeted** : 
-   * "C:\Windows\Temp"
+   * ''THESE FOLDERS REQUIRE RETRIEVAL FROM ENVIRONMENTAL VARIABLES
+   * "C:\Temp"
    * "C:\Windows\Logs\CBS"
    * "C:\Windows\SoftwareDistribution"
+   * ''THESE FOLDERS ARE NORMAL FOLDER PATHS
+   * "C:\temp"
+   * "C:\Program Files\N-able Technologies\NablePatchCache"
+   * "C:\Program Files\N-able Technologies\UpdateServerCache"
    * "C:\Program Files (x86)\N-able Technologies\NablePatchCache"
-   * "C:\Program Files\Microsoft\Exchange Server\V15\Logging" (Sub-Directory Logs)
-   * "C:\inetpub\logs\LogFiles" (Sub-Directory Logs)
+   * "C:\Program Files (x86)\N-able Technologies\UpdateServerCache"
+   * "C:\ProgramData\N-able Technologies\AutomationManager\Logs"
+   * "C:\ProgramData\N-able Technologies\AutomationManager\temp"
+   * "C:\ProgramData\N-able Technologies\AutomationManager\ScriptResults"
+   * "C:\ProgramData\GetSupportService\logs"
+   * "C:\ProgramData\GetSupportService_N-Central\logs"
+   * "C:\ProgramData\GetSupportService_N-Central\Updates"
+   * "C:\inetpub\logs\LogFiles\W3SVC2"
+   * "C:\inetpub\logs\LogFiles\W3SVC1"
+   * ''EXCHANGE LOGGING FOLDERS
+   * "C:\Program Files\Microsoft\Exchange Server\V15\Logging\Diagnostics\AnalyzerLogs"
+   * "C:\Program Files\Microsoft\Exchange Server\V15\Logging\Diagnostics\CertificateLogs"
+   * "C:\Program Files\Microsoft\Exchange Server\V15\Logging\Diagnostics\CosmosLog"
+   * "C:\Program Files\Microsoft\Exchange Server\V15\Logging\Diagnostics\DailyPerformanceLogs"
+   * "C:\Program Files\Microsoft\Exchange Server\V15\Logging\Diagnostics\Dumps"
+   * "C:\Program Files\Microsoft\Exchange Server\V15\Logging\Diagnostics\EtwTraces"
+   * "C:\Program Files\Microsoft\Exchange Server\V15\Logging\Diagnostics\Poison"
+   * "C:\Program Files\Microsoft\Exchange Server\V15\Logging\Diagnostics\ServiceLogs"
+   * "C:\Program Files\Microsoft\Exchange Server\V15\Logging\Diagnostics\Watermarks"
+   * "C:\Program Files\Microsoft\Exchange Server\V15\Logging\MailboxAssistantsLog"
+   * "C:\Program Files\Microsoft\Exchange Server\V15\Logging\MailboxAssociationLog"
+   * "C:\Program Files\Microsoft\Exchange Server\V15\Logging\MigrationMonitorLogs"
+   * "C:\Program Files\Microsoft\Exchange Server\V15\Logging\RpcHttp\W3SVC1"
+   * "C:\Program Files\Microsoft\Exchange Server\V15\Logging\RpcHttp\W3SVC2"
+   * "C:\Program Files\Microsoft\Exchange Server\V15\Logging\HttpProxy\RpcHttp"
    * (WIP) Accepting passed directory via CMD
