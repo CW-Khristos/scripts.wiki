@@ -1,7 +1,7 @@
 **[CClutter](https://github.com/CW-Khristos/scripts/blob/master/CClutter.vbs)** - Removes designated folders and contents, Will write logfile to "C:\cclutter.txt"
  - **Current Validation** : **[Validated]**
- - **Arguments** : 
-   * Does not accept arguments at this time
+ - **Arguments** : 1, Optional 1
+   * **"blnLOG" - OPTIONAL** - Boolean, **"true" / "false"** to write output to logfile
  - **Use** : 
    * **Note** : Script will always run in a command prompt.
    * **Note** : Integrated into Self-Healing options for Server, Workstation, and Laptop service templates.
@@ -9,19 +9,19 @@
      * Create new "Scripting" scheduled task in N-Central, give the task a meaningful name
      * Set administrative credentials if needed. Select "**CClutter**" for "**Repository Item**" field.
      * Select the devices to target for script execution, set an appropriate schedule ("**Now**" is default)
-     * Make sure to adjust "**Execution Timeout**" to 1+ hours, the script is fully automated and will recursively search target directories attempting to delete files and sub-folders.
-     * Set notifications as desired and run the scheduled task. Will write output to "**C:\cclutter.txt**".
+     * Make sure to adjust "**Execution Timeout**" to 4+ hours, the script is fully automated and will recursively search target directories attempting to delete files and sub-folders.
+     * Set notifications as desired and run the scheduled task. Will write output to "**C:\temp\cclutter.txt**", if enabled.
    * **Command Prompt** : 
-     * Right-Click cclutter.vbs, select "**Properties**"
+     * Right-Click **cclutter.vbs**, select "**Properties**"
      * Ensure script is not **blocked**;
        * If you see a button in the lower right labelled "**UnBlock**", click this button  to **unblock** the file.
      * Run **Command Prompt as Admin**
-       * Enter "**cscript.exe //nologo <path to script>\cclutter.vbs**"
+       * Enter "**cscript.exe //nologo <path to script>\cclutter.vbs "true / false"**"
  - **Automated Functions** : 
    * Attempts to delete files from targeted directories
  - **Directories Targeted** : 
    * ''THESE FOLDERS REQUIRE RETRIEVAL FROM ENVIRONMENTAL VARIABLES
-   * "C:\Temp"
+   * "C:\Windows\Temp"
    * "C:\Windows\Logs\CBS"
    * "C:\Windows\SoftwareDistribution"
    * ''THESE FOLDERS ARE NORMAL FOLDER PATHS
