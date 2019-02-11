@@ -1,4 +1,4 @@
-Welcome to the scripts wiki!
+Welcome to the CW Scripts Wiki!
 
 A brief overview of each script available can be found below, as well as link to each script's respective project and wiki (if one is currently in progress / available) : 
 
