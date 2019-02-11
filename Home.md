@@ -15,6 +15,7 @@ A brief overview of each script available can be found below, as well as link to
    - [LSVperm](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/LSVperm.vbs), [Project](https://github.com/CW-Khristos/scripts/projects/10), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/LSVPerm) - Update MSP Backup service logon, restricts LSV permissions.
    - [MSP_Config](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_Config.vbs), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/MSP_Config) - Allows for backend modification of MSP Backup 'config.ini' configuration file.
    - [MSP_LSV](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/msp_lsv.vbs) - Uses the MSP Backup ClientTool.exe utility to export LSV settings.
+   - [MSP_Rotate](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_Rotate.vbs), [Project](https://github.com/CW-Khristos/scripts/projects/9), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/MSP_Rotate) - Archives and rotates MSP Backup Debug Log and LSV Destination storage.
    - [MSP_SSHeal](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_SSHeal.vbs), [Project](https://github.com/CW-Khristos/scripts/projects/1) - Self-Healing script to automate recovery of MSP Backup System State backups.
    - [MSP_Update](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_Update.vbs) - Forces device to download and install latest MSP Backup Manager Client.
    - [Set_MSPArchive](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/set_msparchive.vbs), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/Set_MSPArchive) - Configures MSP Backup Archive schedule via MSP Backup ClientTool.exe utility
@@ -25,7 +26,6 @@ A brief overview of each script available can be found below, as well as link to
    - DrvMap - Map specified Network Share, specified Drive Letter, uses credentials.
    - Percent_Rename - Renames files / folders containing "%".
    - Reboot_Check - Identify and reboot devices with required reboots.
-   - Rotate_MSP - Rotates MSP Backup LSV storage.
    - Rotate_TRX - Rotates TRX backup sets for Jacobi-Lewis.
    - Rotate_SPX (Obsolete) - Rotates SPX backup sets for Greg's Uniform's.
    - Rotate_Sage - Rotates Sage / Peachtree backup sets for Absolute Walls.
