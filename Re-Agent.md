@@ -2,7 +2,7 @@
  - **[Re-Agent Project](https://github.com/CW-Khristos/CW_MSI/projects/1)**
  - **Current Validation** : **[Validated](https://github.com/CW-Khristos/CW_MSI/issues/8)**
  - **Arguments** : 3, Required 2, Optional 1
-   * **"strCID" - REQUIRED** - String, N-Central Customer ID
+   * **"strCID" - REQUIRED** - Integer, N-Central Customer ID
    * **"strCNM" - REQUIRED** - String, N-Central Customer Name
    * **"strSVR" - OPTIONAL** - String, N-Central Server Address
  - **Use** : 
