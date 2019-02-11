@@ -1,4 +1,5 @@
 **[LSVperm](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/LSVperm.vbs)** - Update MSP Backup service logon, restricts LSV permissions.
+ - **[LSVperm Project](https://github.com/CW-Khristos/scripts/projects/10)**
  - **Current Validation** : **[Validated]**
  - **Arguments** : 3, Required 3
    * "LSV Path" - String, Path to MSP Backups Local SpeedVault
