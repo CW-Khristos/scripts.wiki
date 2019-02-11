@@ -12,7 +12,7 @@ A brief overview of each script available can be found below, as well as link to
    - [SVCperm](https://github.com/CW-Khristos/scripts/blob/master/SVCperm.vbs), [Project](https://github.com/CW-Khristos/scripts/projects/7), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/SVCperm) - Designed to configure Service Logon permissions for target user and optionally apply user logon credentials to target service.
 
  - **MSP Backups** : 
-   - [LSVperm](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/LSVperm.vbs), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/LSVPerm) - Update MSP Backup service logon, restricts LSV permissions.
+   - [LSVperm](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/LSVperm.vbs), [Project](https://github.com/CW-Khristos/scripts/projects/10), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/LSVPerm) - Update MSP Backup service logon, restricts LSV permissions.
    - [MSP_Config](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_Config.vbs), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/MSP_Config) - Allows for backend modification of MSP Backup 'config.ini' configuration file.
    - [MSP_LSV](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/msp_lsv.vbs) - Uses the MSP Backup ClientTool.exe utility to export LSV settings.
    - [MSP_SSHeal](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_SSHeal.vbs), [Project](https://github.com/CW-Khristos/scripts/projects/1) - Self-Healing script to automate recovery of MSP Backup System State backups.
