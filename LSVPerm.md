@@ -1,6 +1,7 @@
 **[LSVperm](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/LSVperm.vbs)** - Update MSP Backup service logon, restricts LSV permissions.
  - **[LSVperm Project](https://github.com/CW-Khristos/scripts/projects/10)**
  - **Current Validation** : **[Validated]**
+ - **Known Bugs** : [LSVperm.vbs - No Fix - Takeown Bug](https://github.com/CW-Khristos/scripts/issues/34)
  - **Arguments** : 3, Required 3
    * "LSV Path" - String, Path to MSP Backups Local SpeedVault
    * "Username" - String, Username to  set ownership / lock permissions, should be RMMTech
