@@ -23,5 +23,5 @@
    * Creates / updates (**Local**) RMMTech user, adding to (**Local**) Administrators group
    * Creates / updates (**Domain**) RMMTech user, adding to (**Local** and **Domain**) Administrators group, will prompt for whether device is on domain and will join device to domain with provided credentials (re-run this stage to create RMMTech after joining to domain)
    * Downloads and uses SVCperm.vbs script to grant Service Logon rights to RMMTech user, reminds technician to configure RMMTech administrative credentials in N-Central
-   * (WIP) Downloads and executes installs for protection plan setup (Windows Agent, AV, Windows Probe, MSP Backup, MSP Backup Virtual Drive).
+   * **(WIP)** Downloads and executes installs for protection plan setup (Windows Agent, AV, Windows Probe, MSP Backup, MSP Backup Virtual Drive).
    * Prompts reminders to enable specific monitors / service templates within N-Central (AV, Patching, MSP Backup LSV, MSP Backup Archives).
