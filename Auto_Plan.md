@@ -19,7 +19,7 @@
  - **Automated Functions** : 
    * Changes power plan to High Performance
    * Disables hibernation options
-   * Allows for renaming computer with remainder regarding using appropriate naming standard (<CO Initial> - <Device Class> - <Person / Purpose>)
+   * Allows for renaming computer with remainder regarding using appropriate naming standard (CO Initial - Device Class - Person / Purpose)
    * Creates / updates (**Local**) RMMTech user, adding to (**Local**) Administrators group
    * Creates / updates (**Domain**) RMMTech user, adding to (**Local** and **Domain**) Administrators group, will prompt for whether device is on domain and will join device to domain with provided credentials (re-run this stage to create RMMTech after joining to domain)
    * Downloads and uses SVCperm.vbs script to grant Service Logon rights to RMMTech user, reminds technician to configure RMMTech administrative credentials in N-Central
