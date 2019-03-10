@@ -15,13 +15,16 @@
      * Ensure script is not **blocked**;
        * If you see a button in the lower right labelled "**UnBlock**", click this button  to **unblock** the file.
      * Run **Command Prompt as Admin**
-       * Enter "**cscript.exe //nologo <path to script>\auto_plan.vbs**"
+       * Enter "**cscript.exe //nologo "path_to_script\auto_plan.vbs"**"
  - **Automated Functions** : 
    * Changes power plan to High Performance
-   * Disables hibernation options
+   * Disables hibernation options and starts and configures Network Discovery services to "auto" start
    * Allows for renaming computer with remainder regarding using appropriate naming standard (CO Initial - Device Class - Person / Purpose)
    * Creates / updates (**Local**) RMMTech user, adding to (**Local**) Administrators group
    * Creates / updates (**Domain**) RMMTech user, adding to (**Local** and **Domain**) Administrators group, will prompt for whether device is on domain and will join device to domain with provided credentials (re-run this stage to create RMMTech after joining to domain)
    * Downloads and uses SVCperm.vbs script to grant Service Logon rights to RMMTech user, reminds technician to configure RMMTech administrative credentials in N-Central
-   * **(WIP)** Downloads and executes installs for protection plan setup (Windows Agent, AV, Windows Probe, MSP Backup, MSP Backup Virtual Drive).
-   * Prompts reminders to enable specific monitors / service templates within N-Central (AV, Patching, MSP Backup LSV, MSP Backup Archives).
+   * Downloads and executes SNMPparam.vbs script to install and configure SNMP services, reminds technician to configure SNMP monitoring device settings and configure Customer SNMP profile
+   * Downloads and executes installs for protection plan setup (Windows Agent, Windows Probe)
+   * Downloads and executes installs for latest MSP Backup Client, MSP Backup Virtual Drive (can configure LSV and run LSVperm.vbs script, configure MSP Backup Archive schedule, run SVCperm.vbs script to configure Backup Service Controller service)
+   * **(WIP) Downloads and executes installs for Protection Plan setup (AV Defender, MSP Backup Virtual Drive with custom Drive Letter)
+   * Prompts reminders to enable specific monitors / service templates within N-Central (AV Defender, Patching, MSP Backup LSV, MSP Backup Archives, Windows Agent, Windows Probe, AV Update Server, Patch Cache Server).
