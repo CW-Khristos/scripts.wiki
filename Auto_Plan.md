@@ -1,5 +1,6 @@
 **(WIP) [Auto_Plan](https://github.com/CW-Khristos/scripts/blob/master/auto_plan.vbs)** - Script is designed to automate / provide consistency with setup of protection plan setup options. This will require technicians to provide "customized" options during execution of script, each "Stage" of Auto_Plan is focused on applying specific settings which are either required or at least beneficial to setup within N-Central or in support of monitoring by N-Central or the Windows Probe Software installed at customer site, "Stages" are meant to be run in the order they are presented; with some circumstances which will require running the same "Stage" a second time.
  - **[Auto_Plan Project](https://github.com/CW-Khristos/scripts/projects/3)**
+ - **Proof of Concept** : [**Workgroup Environment**](https://computerwarriors.sharepoint.com/:v:/s/BizClass/EUJleN6U61FPnPHpKLqS3iEBYvNe7j3YsKjBy76kDxDv-g?e=51TaAf) -- [**Domain Environment**](https://computerwarriors.sharepoint.com/:v:/s/BizClass/EayQhXv3zmhOgFjbcqgO45sBOK-4IwkZo6VLlMCbiBA0mQ?e=WQJcku)
  - **Current Validation** : **[Not Validated](https://github.com/CW-Khristos/scripts/issues/6)**
  - **Arguments** : 
    * Does not accept arguments at this time
