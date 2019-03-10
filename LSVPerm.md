@@ -9,7 +9,7 @@
  - **Use** : 
    * **Scheduled Task** : 
      * Create new "Scripting" scheduled task in N-Central, give the task a meaningful name
-     * Set RMMTech credentials, select "**LSVperm**" for "**Repository Item**" field.
+     * **Must Set RMMTech credentials for LSVperm.vbs to execute [takeown](https://github.com/CW-Khristos/scripts/issues/34) correctly**, select "**LSVperm**" for "**Repository Item**" field.
      * Select the devices to target for script execution, set an appropriate schedule ("**Now**" is default)
      * Make sure to adjust "**Execution Timeout**" to 6+ hours, the script will be busy reassigning permissions for the MSP Backup LSV destination folder and files. The size of the backups is a consideration for this time, it may need to be extended or it may be more efficient to create a new folder, removing the previous one. This will re-sync the LSV with new files, but will require far less time.
      * Configure Arguments "**LSV Path**" "**Username**" "**Password**" accordingly, replacing everything in quotes with the appropriate values for the customer's setup (use our RMMTech for "**Username**" and "**Password**").
