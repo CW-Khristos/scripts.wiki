@@ -1,7 +1,8 @@
 **[LSVperm](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/LSVperm.vbs)** - Update MSP Backup service logon, restricts LSV permissions.
  - **[LSVperm Project](https://github.com/CW-Khristos/scripts/projects/10)**
  - **Current Validation** : **[Validated]**
- - **Known Bugs** : [LSVperm.vbs - No Fix - Takeown Bug](https://github.com/CW-Khristos/scripts/issues/34)
+ - **Known Bugs** : 
+   * [LSVperm.vbs - No Fix - Takeown Bug](https://github.com/CW-Khristos/scripts/issues/34) - Found that when running LSVperm manually (not as a scheduled task in NCentral), the "takeown" commands are issued as the user running the task, this was causing the local system to be the user "takeown" grants permissions to instead of passed user. Attempted to correct with switches to pass takeown the user as well, takeown doesn't really operate in this manner to give another user ownership. Due to this, LSVperm will need to be a scheduled task or run by a technician in a remote session, using the remote CMD shell in NCentral or MSP Connect will always result in takeown running as the system
  - **Arguments** : 3, Required 3
    * "LSV Path" - String, Path to MSP Backups Local SpeedVault
    * "Username" - String, Username to  set ownership / lock permissions, should be RMMTech
