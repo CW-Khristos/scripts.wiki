@@ -1,6 +1,7 @@
 **[SVCperm.vbs](https://github.com/CW-Khristos/scripts/blob/master/SVCperm.vbs) "strUSR" "strPWD" "strSVC"** - Designed to configure Service Logon permissions for target user and optionally apply user logon credentials to target service.
  - **[SVCperm Project](https://github.com/CW-Khristos/scripts/projects/7)**
- - **Current Validation** : **[Validated](https://github.com/CW-Khristos/scripts/issues/37)**
+ - **Current Validation** : **[Validated](https://github.com/CW-Khristos/scripts/pull/38)**
+ - **Current Branch** : **[master](https://github.com/CW-Khristos/scripts/tree/master) (Production)**
  - **Arguments** : 3, Required 1
    * **"strUSR" - REQUIRED** - String, Target user for granting Service Logon permissions, should be RMMTech
    * **"strPWD" - OPTIONAL** - String, Target user password for setting service logon credentials, should be RMMTech
