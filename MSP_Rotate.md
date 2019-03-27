@@ -1,8 +1,9 @@
-**[MSP_Rotate.vbs](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_Rotate.vbs) "strLSV" "intAGE" "blnRUN"** - Designed to archive and rotate MSP Backup Debug Logs and LSV Destination storage.
+**[MSP_Rotate.vbs](https://github.com/CW-Khristos/scripts/blob/dev/MSP%20Backups/MSP_Rotate.vbs) "strLSV" "intAGE" "blnRUN"** - Designed to archive and rotate MSP Backup Debug Logs and LSV Destination storage.
  - **[MSP_Rotate Project](https://github.com/CW-Khristos/scripts/projects/9)**
  - **Current Validation** : **[Validated](https://github.com/CW-Khristos/scripts/issues/26)**
+ - **Current Branch** : **[dev](https://github.com/CW-Khristos/scripts/tree/dev) (Validation Development)**
  - **Arguments** : 3, Required 1, Optional 2
-   * **"strLSV" - REQUIRED** - String, LSV Destination path, can be blank ("") as script will attempt to locate LSV Destiantion
+   * **"strLSV" - REQUIRED** - String, LSV Destination path, can be blank ("") as script will attempt to locate LSV Destination
    * **"intAGE" - OPTIONAL** - Integer, Age (in days) of files / folders to retain, those modified **after** this period will be archived and deleted.
    * **"blnRUN" - OPTIONAL** - Boolean, **"true / false"**  to set whether files / folders should be archived and deleted
  - **Use** : 
