@@ -1,6 +1,7 @@
 **[Re-Probe](https://github.com/CW-Khristos/CW_MSI/blob/master/reprobe.vbs) "strCID" "strCNM" "strPRB" "strDMN" "strUSR" "strPWD" "strSVR"** - Designed to automate download and install of CW Windows Probe software.
  - **[Re-Probe Project](https://github.com/CW-Khristos/CW_MSI/projects/2)**
  - **Current Validation** : **[Validated](https://github.com/CW-Khristos/CW_MSI/issues/10)**
+ - **Current Branch** : **[master](https://github.com/CW-Khristos/CW_MSI/tree/master) (Production)**
  - **Arguments** : 7, Required 6, Optional 1
    * **"strCID" - REQUIRED** - Integer, N-Central Customer ID
    * **"strCNM" - REQUIRED** - String, N-Central Customer Name
