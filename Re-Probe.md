@@ -1,13 +1,12 @@
-**[Re-Probe](https://github.com/CW-Khristos/CW_MSI/blob/dev/reprobe.vbs) "strCID" "strCNM" "strPRB" "strDMN" "strUSR" "strPWD" "strSVR"** - Designed to automate download and install of CW Windows Probe software.
+**[Re-Probe](https://github.com/CW-Khristos/CW_MSI/blob/dev/reprobe.vbs) "strCID" "strCNM" "strPRB" "strUSR" "strPWD" "strSVR"** - Designed to automate download and install of CW Windows Probe software.
  - **[Re-Probe Project](https://github.com/CW-Khristos/CW_MSI/projects/2)**
- - **Current Validation** : **[Validated](https://github.com/CW-Khristos/CW_MSI/issues/10)**
+ - **Current Validation** : **[Development](https://github.com/CW-Khristos/CW_MSI/issues/12)**
  - **Current Branch** : **[dev](https://github.com/CW-Khristos/CW_MSI/tree/dev) (Validation Development)**
- - **Arguments** : 7, Required 6, Optional 1
+ - **Arguments** : 6, Required 5, Optional 1
    * **"strCID" - REQUIRED** - Integer, N-Central Customer ID
    * **"strCNM" - REQUIRED** - String, N-Central Customer Name
-   * **"strPRB" - REQUIRED** - String, N-Central Probe Type : **Workgroup_Windows / Network_Windows**
-   * **"strDMN" - REQUIRED** - String, Domain Name of devices; if Workgroup, this argument is not used but **MUST** be passed!
-   * **"strUSR" - REQUIRED** - String, Administrative User to use for Probe authentication; if Workgroup this **MUST** be the same user on **ALL** devices and it **MUST** be in the **Local Administrators** group **AND** have Service Logon permissions!
+   * **"strPRB" - REQUIRED** - String, N-Central Probe Type : **Workgroup / Domain**; this will be "translated" via the script to be passed as **Workgroup_Windows / Network_Windows** when calling the Probe MSI Installer.
+   * **"strUSR" - REQUIRED** - String, Administrative User to use for Probe authentication; if Workgroup this **MUST** be the same user on **ALL** devices and it **MUST** be in the **Local Administrators** group **AND** have Service Logon permissions (Re-Probe utilizes SVCperm to apply service logon permissions)!
    * **"strPWD" - REQUIRED** - String, Administrative User Password
    * **"strSVR" - OPTIONAL** - String, N-Central Server Address
  - **Use** : 
@@ -22,9 +21,10 @@
      * Ensure script is not **blocked**;
        * If you see a button in the lower right labelled "**UnBlock**", click this button  to **unblock** the file.
      * Run **Command Prompt as Admin**
-       * Enter " **cscript.exe //nologo <path to script>\reprobe.vbs "strCID" "strCNM" "strPRB" "strDMN" "strUSR" "strPWD" "strSVR"** "
+       * Enter " **cscript.exe <path to script>\reprobe.vbs "strCID" "strCNM" "strPRB" "strUSR" "strPWD" "strSVR"** "
  - **Automated Functions** : 
    * Checks script version and downloads latest version, if needed
+   * Downloads and executes SVCperm.vbs to apply service logon permissions
    * Downloads Windows Probe MSI install package
    * Runs Windows Probe MSI install package silently with passed arguments, with verbose logging
    * Windows Probe MSI Installer verbose install log will output to "**C:\temp\probe_install.txt**" on local device.
