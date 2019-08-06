@@ -22,6 +22,6 @@
        * Enter " **cscript.exe path_to_script\reagent.vbs "strCID" "strSVR"** "
  - **Automated Functions** : 
    * Checks script version and downloads latest version, if needed
-   * Downloads Windows Agent EXE install package
-   * Runs Windows Agent EXE install package silently with passed arguments, with verbose logging
+   * Downloads Customer Specific Windows Agent EXE install package
+   * Runs Customer Specific Windows Agent EXE install package silently with passed arguments, with verbose logging
    * (OBSOLETE : EXE Installer does not allow for verbose logging) Windows Agent MSI Installer verbose install log will output to "**C:\temp\agent_install.txt**" on local device.
