@@ -9,8 +9,8 @@
    * **Scheduled Task** : 
      * Create new "**Scripting**" scheduled task in N-Central, give the task a meaningful name
      * Set RMMTech credentials, select "**Re-Agent**" for "**Repository Item**" field.
-     * **REQUIRED** - Set "**<customer ID>**" in Command Line Parameters field.
-     * **OPTIONAL** - Set "**<server address>**" in Command Line Parameters field.
+     * **REQUIRED** - Set "**customer ID**" in Command Line Parameters field.
+     * **OPTIONAL** - Set "**server address**" in Command Line Parameters field.
      * Select the devices to target for script execution, set an appropriate schedule ("**Now**" is default)
      * Make sure to adjust "**Execution Timeout**" to 1+ hours, the script will download and run Customer Specific Windows Agent EXE installer and re-configure Windows Agent if already installed.
      * Set notifications as desired and run the scheduled task. Will write output to "**C:\temp\REAGENT**".
@@ -19,7 +19,7 @@
      * Ensure script is not **blocked**;
        * If you see a button in the lower right labelled "**UnBlock**", click this button  to **unblock** the file.
      * Run **Command Prompt as Admin**
-       * Enter " **cscript.exe <path to script>\reagent.vbs "strCID" "strSVR"** "
+       * Enter " **cscript.exe path to script\reagent.vbs "strCID" "strSVR"** "
  - **Automated Functions** : 
    * Checks script version and downloads latest version, if needed
    * Downloads Windows Agent EXE install package
