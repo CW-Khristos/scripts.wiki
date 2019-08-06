@@ -19,7 +19,7 @@
      * Ensure script is not **blocked**;
        * If you see a button in the lower right labelled "**UnBlock**", click this button  to **unblock** the file.
      * Run **Command Prompt as Admin**
-       * Enter " **cscript.exe path to script\reagent.vbs "strCID" "strSVR"** "
+       * Enter " **cscript.exe path_to_script\reagent.vbs "strCID" "strSVR"** "
  - **Automated Functions** : 
    * Checks script version and downloads latest version, if needed
    * Downloads Windows Agent EXE install package
