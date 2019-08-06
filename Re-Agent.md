@@ -1,7 +1,7 @@
 **[Re-Agent](https://github.com/CW-Khristos/CW_MSI/blob/dev/reagent.vbs) "strCID" "strCNM" "strSVR"** - Designed to automate download and install of CW Windows Agent software.
  - **[Re-Agent Project](https://github.com/CW-Khristos/CW_MSI/projects/1)**
  - **Current Validation** : **[Validated](https://github.com/CW-Khristos/CW_MSI/issues/11)**
- - **Current Branch** : **[master](https://github.com/CW-Khristos/CW_MSI/tree/master) (Validation Development)**
+ - **Current Branch** : **[master](https://github.com/CW-Khristos/CW_MSI/tree/master) (Validated)**
  - **Arguments** : 2, Required 1, Optional 1
    * **"strCID" - REQUIRED** - Integer, N-Central Customer ID
    * **"strSVR" - OPTIONAL** - String, N-Central Server Address
