@@ -34,6 +34,8 @@ Inability to access file dependencies - This is usually reported by the affected
  - **Customers with Pre / Post-Backup Scripts** : DO NOT restart the backup controller service / backups or change exclusions (files or folders to be / not be backed up) or other backup settings without first obtaining approval. Running a backup (or restarting the backup service) will cause the scripted backups to halt customer services!
    * **Robert Nyberg DDS - RNDDS-SRV-ADSRV** - [T20170806.0050](https://ww3.autotask.net/Mvc/ServiceDesk/TicketDetail.mvc?workspace=False&ids%5B0%5D=43015&ticketId=43015), [T20190116.0105](https://ww3.autotask.net/Autotask/AutotaskExtend/ExecuteCommand.aspx?Code=OpenTicketDetail&TicketID=174741)
    * **Johnson Drug - JDCSrv**
+   * **Signature Smiles - SS-SV-Midserver1**
+   * **Signature Smiles - SS-SV-DC01**
 
  - **Configuring Pre / Post-Backup Scripts** :
    * Functional script "templates" have been created and are in production on 2 of our customers' servers. Script templates are attached, scripts will need to be modified to be appropriate to the customer's specific needs and then uploaded to the MSP MaxBackup dashboard on the local device running MSP Backups. Once uploaded, set backups to make use of pre / post-backup script as needed.
