@@ -8,6 +8,7 @@ A brief overview of each script available can be found below, as well as link to
    - AVD_Latest_Tool - Archive with NRC AV Defender Uninstall and "RunMe_AVD_Removal" script.
    - [Re-Agent](https://github.com/CW-Khristos/CW_MSI/blob/master/reagent.vbs), [Project](https://github.com/CW-Khristos/CW_MSI/projects/1), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/Re-Agent) - Automates download and install of CW Windows Agent.
    - [Re-Probe](https://github.com/CW-Khristos/CW_MSI/blob/master/reprobe.vbs), [Project](https://github.com/CW-Khristos/CW_MSI/projects/2), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/Re-Probe) - Automates download and install of CW Windows Software Probe.
+   - [RMM_Logo](https://github.com/CW-Khristos/scripts/blob/dev/rmm_logo.vbs), [Project](https://github.com/CW-Khristos/scripts/projects/11), KB / Wiki - Automates download and setup of CW RMMTech User Logo
    - [SNMPparam](https://github.com/CW-Khristos/scripts/blob/master/SNMPparam.vbs), [Project](https://github.com/CW-Khristos/scripts/projects/5), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/SNMPparam) - Designed to configure / monitor SNMP configurations.
    - [SVCperm](https://github.com/CW-Khristos/scripts/blob/master/SVCperm.vbs), [Project](https://github.com/CW-Khristos/scripts/projects/7), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/SVCperm) - Designed to configure Service Logon permissions for target user and optionally apply user logon credentials to target service.
 
