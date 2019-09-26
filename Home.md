@@ -28,6 +28,7 @@ A brief overview of each script available can be found below, as well as link to
    - [CClutter](https://github.com/CW-Khristos/scripts/blob/master/CClutter.vbs), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/CClutter) - Clears disk space by removing typical temp files.
    - CSize - Calculate approx size of user "Documents" directory.
    - DrvMap - Map specified Network Share, specified Drive Letter, uses credentials.
+   - FastNet - Automate download and execution of Fast SpeedTest CMD Utility for remote speed tests with logging.
    - Percent_Rename - Renames files / folders containing "%".
    - Reboot_Check - Identify and reboot devices with required reboots.
    - Rotate_TRX - Rotates TRX backup sets for Jacobi-Lewis.
