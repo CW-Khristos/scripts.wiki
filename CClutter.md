@@ -1,4 +1,4 @@
-**[CClutter](https://github.com/CW-Khristos/scripts/blob/master/CClutter.vbs)** - Removes designated folders and contents, Will write logfile to "C:\cclutter.txt"
+**[CClutter](https://github.com/CW-Khristos/scripts/blob/master/CClutter.vbs)** - Removes designated folders and contents, Will write logfile to "C:\temp\cclutter.txt"
  - **Current Validation** : **[Validated]**
  - **Arguments** : 1, Optional 1
    * **"blnLOG" - OPTIONAL** - Boolean, **"true" / "false"** to write output to logfile
