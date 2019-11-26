@@ -27,7 +27,7 @@
    * arrUSR(6) = "Guest"
    * arrUSR(7) = "Public"
    * arrUSR(8) = "All Users"
-   * arrUSR(9) = "_ _sbs_netsetup_ _" (without spaces, these were included to stop mark-down formatting)
+   * arrUSR(9) = "_ _ sbs _ netsetup _ _" (without spaces, these were included to stop mark-down formatting)
    * arrUSR(10) = "Default"
    * arrUSR(11) = "Default User"
    * arrUSR(12) = "DefaultAccount"
