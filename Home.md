@@ -25,9 +25,10 @@ A brief overview of each script available can be found below, as well as link to
    - [Set_MSPArchive](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/set_msparchive.vbs), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/Set_MSPArchive) - Configures MSP Backup Archive schedule via MSP Backup ClientTool.exe utility
 
  - **MISC** : 
-   - [AcctClean](https://github.com/CW-Khristos/scripts/blob/dev/AcctClean.vbs), [Project](https://github.com/CW-Khristos/scripts/projects/16), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/AcctClean) - Designed to automate identifying and removing all unnecessary local user accounts from a target device
+   - [AcctClean](https://github.com/CW-Khristos/scripts/blob/dev/AcctClean.vbs), [Project](https://github.com/CW-Khristos/scripts/projects/16), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/AcctClean) - Designed to automate identifying and removing all unnecessary local user accounts from a target device.
    - [CClutter](https://github.com/CW-Khristos/scripts/blob/master/CClutter.vbs), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/CClutter) - Clears disk space by removing typical temp files.
    - CSize - Calculate approx size of user "Documents" directory.
+   - [Disk_Usage](https://github.com/CW-Khristos/scripts/blob/master/disk_usage.vbs), [Project](https://github.com/CW-Khristos/scripts/projects/13), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/Disk_Usage) - Designed to automate analysis and reporting of Disk Usage statistics using X.Robot CMD Utility.
    - DrvMap - Map specified Network Share, specified Drive Letter, uses credentials.
    - [FastNet](https://github.com/CW-Khristos/scripts/blob/master/fastnet.vbs), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/FastNet) - Automate download and execution of Fast SpeedTest CMD Utility for remote speed tests with logging.
    - Percent_Rename - Renames files / folders containing "%".
