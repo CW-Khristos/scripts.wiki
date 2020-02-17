@@ -7,6 +7,8 @@ A brief overview of each script available can be found below, as well as link to
    - (WIP) [AVD_Removal](https://github.com/CW-Khristos/scripts/blob/dev/avd_removal.vbs), [Project](https://github.com/CW-Khristos/scripts/projects/17) - AV Defender Product Cleaner. (USE AT OWN RISK)
    - (WIP) [Auto_Plan](https://github.com/CW-Khristos/scripts/blob/dev/auto_plan.vbs), [Project](https://github.com/CW-Khristos/scripts/projects/3), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/Auto_Plan) - Automation of protection plan setup options, not yet fully automated, integrates Re-Agent and Re-Probe, does not accept parameters.
    - AVD_Latest_Tool - Archive with NRC AV Defender Uninstall and "RunMe_AVD_Removal" script.
+   - [powerCFG](https://github.com/CW-Khristos/scripts/blob/master/powerCFG.vbs) - Turn Hibernation On / Off and set High Perf Power Plan
+   - [qSMART](https://github.com/CW-Khristos/scripts/blob/master/qsmart.vbs0 - Query Drive SMART Attributes
    - [Re-Agent](https://github.com/CW-Khristos/CW_MSI/blob/master/reagent.vbs), [Project](https://github.com/CW-Khristos/CW_MSI/projects/1), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/Re-Agent) - Automates download and install of CW Windows Agent.
    - [Re-Probe](https://github.com/CW-Khristos/CW_MSI/blob/master/reprobe.vbs), [Project](https://github.com/CW-Khristos/CW_MSI/projects/2), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/Re-Probe) - Automates download and install of CW Windows Software Probe.
    - [RMM_Logo](https://github.com/CW-Khristos/scripts/blob/dev/rmm_logo.vbs), [Project](https://github.com/CW-Khristos/scripts/projects/11), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/RMM_Logo) - Automates download and setup of CW RMMTech User Logo
@@ -33,11 +35,15 @@ A brief overview of each script available can be found below, as well as link to
    - DrvMap - Map specified Network Share, specified Drive Letter, uses credentials.
    - [FastNet](https://github.com/CW-Khristos/scripts/blob/master/fastnet.vbs), [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/FastNet) - Automate download and execution of Fast SpeedTest CMD Utility for remote speed tests with logging.
    - Percent_Rename - Renames files / folders containing "%".
+   - [PingTest](https://github.com/CW-Khristos/scripts/blob/master/pingtest.vbs) - Ping Test with Logging and Tracert
    - Reboot_Check - Identify and reboot devices with required reboots.
    - Rotate_TRX - Rotates TRX backup sets for Jacobi-Lewis.
    - Rotate_SPX (Obsolete) - Rotates SPX backup sets for Greg's Uniform's.
    - Rotate_Sage - Rotates Sage / Peachtree backup sets for Absolute Walls.
    - RunMe_AVD_Removal - Semi-Auto AV Defender Uninstaller.
    - SysNFO - Collect system information for plan setup / auditing.
-   - VSS_Fix - Re-registers VSS components.
+   - [TaskKill_Force](https://github.com/CW-Khristos/scripts/blob/dev/TaskKill_Force.vbs)
+   - [VSS_Fix](https://github.com/CW-Khristos/scripts/blob/master/VSS_Fix.vbs) - Re-registers VSS components.
    - WMI_Disk - Collects WMI Disk data, used as detailed report triggered by self-healing
+   - [WMI_FIX_NORESTART](https://github.com/CW-Khristos/scripts/blob/master/WMI_FIX_NORESTART.vbs)
+   - [WMI_FIX_NORESTART](https://github.com/CW-Khristos/scripts/blob/master/WMI_FIX_RESTART.vbs)
