@@ -4,7 +4,7 @@
  - **Current Branch** : **[master](https://github.com/CW-Khristos/CW_MSI/tree/master) (Validated)**
 
  - **[Re-Agent (Customer-Specific .EXE Method)](https://github.com/CW-Khristos/CW_MSI/blob/master/reagent.vbs)**
-   * reagent.vbs "<strCID>" "<strSRV>"
+   * reagent.vbs "[strCID]" "[strSRV]"
  - **Arguments** : 2, Required 1, Optional 1
    * **"strCID" - REQUIRED** - Integer, N-Central Customer ID
    * **"strSVR" - OPTIONAL** - String, N-Central Server Address
