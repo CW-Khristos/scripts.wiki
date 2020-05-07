@@ -9,7 +9,7 @@
      * **"strUSR" - REQUIRED** - String, Target User for Service Logon permissions
      * **"strOPT" - REQUIRED** - String, Target 'Local' / 'Domain' Logon
      * **"strPWD" - OPTIONAL** - String, Target User Password for logon
-     * **"strSVC" - REQUIRED** - String, Target Service to update with Target User Logon
+     * **"strSVC" - Optional** - String, Target Service to update with Target User Logon
 
 
  - **Use** : 
