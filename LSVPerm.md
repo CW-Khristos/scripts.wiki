@@ -8,7 +8,7 @@
    * [LSVperm.vbs - No Fix - Takeown Bug](https://github.com/CW-Khristos/scripts/issues/34) - Found that when running LSVperm manually (not as a scheduled task in NCentral), the "takeown" commands are issued as the user running the task, this was causing the local system to be the user "takeown" grants permissions to instead of passed user. Attempted to correct with switches to pass takeown the user as well, takeown doesn't really operate in this manner to give another user ownership. Due to this, LSVperm will need to be a scheduled task or run by a technician in a remote session, using the remote CMD shell in NCentral or MSP Connect will always result in takeown running as the system
 
 
- - **[LSVperm](https://github.com/CW-Khristos/scripts/blob/dev/MSP%20Backups/LSVperm.vbs)**
+ - **[LSVperm](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/LSVperm.vbs)**
    * LSVperm.vbs "[strLSV]" "[strUSR]" "[strPWD]" "[strOPT]"
    * **Arguments** : 4, Required 4
      * **"strLSV" - REQUIRED** - String, Path to MSP Backups Local SpeedVault
@@ -31,7 +31,9 @@
      * Ensure script is not **blocked**;
        * If you see a button in the lower right labelled "**UnBlock**", click this button  to **unblock** the file.
      * Run **Command Prompt as Admin**
-       * Enter "**cscript.exe //nologo <path to script>\LSVperm.vbs "strLSV" "strUSR" "strPWD"**"
+       * Enter "**cscript.exe //nologo <path to script>\LSVperm.vbs "[strLSV]" "[strUSR]" "[strPWD]" "[strOPT]"**"
+
+
  - **Automated Functions** : 
    * Stops "**Backup Service Controller**" service, updates service logon with **Username** and **Password** credentials
    * Takes ownership of **LSV Path**, removes all configured User permissions, assigns Full Control to **Username**
