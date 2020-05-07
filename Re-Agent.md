@@ -34,7 +34,7 @@
      * **"strSVR" - OPTIONAL** - String, N-Central Server Address
 
 
- - **[Re-Agent (Customer-Specific .EXE Method - DEPRECATED)](https://github.com/CW-Khristos/CW_MSI/blob/master/reagent.vbs)**
+ - **[Re-Agent Customer-Specific .EXE Method - DEPRECATED](https://github.com/CW-Khristos/CW_MSI/blob/master/reagent.vbs)**
    * reagent.vbs "[strCID]" "[strSRV]"
    * **Arguments** : 2, Required 1, Optional 1
      * **"strCID" - REQUIRED** - Integer, N-Central Customer ID
