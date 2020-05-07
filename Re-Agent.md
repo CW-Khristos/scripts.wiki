@@ -4,13 +4,6 @@
  - **Current Branch** : **[master](https://github.com/CW-Khristos/CW_MSI/tree/master) (Validated)**
 
 
- - **[Re-Agent (Customer-Specific .EXE Method)](https://github.com/CW-Khristos/CW_MSI/blob/master/reagent.vbs)**
-   * reagent.vbs "[strCID]" "[strSRV]"
-   * **Arguments** : 2, Required 1, Optional 1
-     * **"strCID" - REQUIRED** - Integer, N-Central Customer ID
-     * **"strSVR" - OPTIONAL** - String, N-Central Server Address
-
-
  - **[Re-Agent - .EXE Method](https://github.com/CW-Khristos/CW_MSI/blob/master/exe_reagent.vbs)**
    * exe_reagent.vbs "[strCID]" "[strCNM]" "[strSRV]"
    * **Arguments** : 3, Required 2, Optional 1
@@ -39,6 +32,14 @@
    * **Arguments** : 2, Required 1, Optional 1
      * **"strKEY" - REQUIRED** - String, N-Central Device Activation Key
      * **"strSVR" - OPTIONAL** - String, N-Central Server Address
+
+
+ - **[Re-Agent (Customer-Specific .EXE Method - DEPRECATED)](https://github.com/CW-Khristos/CW_MSI/blob/master/reagent.vbs)**
+   * reagent.vbs "[strCID]" "[strSRV]"
+   * **Arguments** : 2, Required 1, Optional 1
+     * **"strCID" - REQUIRED** - Integer, N-Central Customer ID
+     * **"strSVR" - OPTIONAL** - String, N-Central Server Address
+     * **DEPRECATED - May work, but it may cause the device to receive a new activation key and so should only be used as a last resort**
 
 
  - **Use** : 
