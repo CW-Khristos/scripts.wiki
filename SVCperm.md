@@ -1,7 +1,7 @@
 **SVCperm"** - Designed to configure Service Logon permissions for target user and optionally apply user logon credentials to target service.
  - **[SVCperm Project](https://github.com/CW-Khristos/scripts/projects/7)**
- - **Current Validation** : **[Validated](https://github.com/CW-Khristos/scripts/pull/38)**
- - **Current Branch** : **[master](https://github.com/CW-Khristos/scripts/tree/master) (Production)**
+ - **Current Validation** : **[Validated](https://github.com/CW-Khristos/scripts/pull/74)**
+ - **Current Branch** : **[master](https://github.com/CW-Khristos/scripts/tree/master) (Validated)**
 
  - **[SVCperm](https://github.com/CW-Khristos/scripts/blob/master/SVCperm.vbs)**
    * SVCperm.vbs "[strUSR]" "[strOPT]" "[strPWD]" "[strSVC]"
