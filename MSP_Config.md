@@ -1,11 +1,11 @@
 **MSP_Config** - Designed to update the MSP Backup 'config.ini' file in a semi-automated fashion, currently can only add internal strings.
  - **[MSP_Config Project](https://github.com/CW-Khristos/scripts/projects/19)**
- - **Current Validation** : **[Validated](https://github.com/CW-Khristos/CW_MSI/pull/20)**
+ - **Current Validation** : **[Validated](https://github.com/CW-Khristos/scripts/issues/63)**
  - **Current Branch** : **[master](https://github.com/CW-Khristos/CW_MSI/tree/master) (Validated)**
 
 
  - **[MSP_Config](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_Config.vbs)**
-   * exe_reagent.vbs "[strCID]" "[strCNM]" "[strSRV]"
+   * MSP_Config.vbs "[strHDR]" "[strCHG]" "[strVAL]" "[blnFORCE]"
    * **Arguments** : 4, Required 3, Optional 1
      * **"strHDR" - REQUIRED** - String, Target Header ("Section") of 'config.ini' file to modify
      * **"strCHG" - REQUIRED** - String, Target String to insert into 'config.ini' file
