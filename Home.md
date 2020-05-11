@@ -31,6 +31,8 @@ A brief overview of each script available can be found below, as well as link to
  - **MSP Backups** : 
    - [LSVperm](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/LSVperm.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/10) | [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/LSVPerm)
      - Update MSP Backup service logon, restricts LSV permissions
+   - [MSP_Archive](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_Archive.vbs) | [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/Set_MSPArchive)
+     - Configures MSP Backup Archive schedule via MSP Backup ClientTool.exe utility
    - [MSP_Config](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_Config.vbs) | [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/MSP_Config)
      - Allows for backend modification of MSP Backup 'config.ini' configuration file
    - [MSP_LSV](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/msp_lsv.vbs)
@@ -50,8 +52,7 @@ A brief overview of each script available can be found below, as well as link to
      - Planned for on-demand or recurring task execution
    - [MSP_Update](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_Update.vbs)
      - Forces device to download and install latest MSP Backup Manager Client.
-   - [Set_MSPArchive](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/set_msparchive.vbs) | [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/Set_MSPArchive)
-     - Configures MSP Backup Archive schedule via MSP Backup ClientTool.exe utility
+
 
  - **MISC** : 
    - [AcctClean](https://github.com/CW-Khristos/scripts/blob/dev/AcctClean.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/16) | [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/AcctClean)
