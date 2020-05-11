@@ -7,10 +7,10 @@
  - **[MSP_Config](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_Config.vbs)**
    * MSP_Config.vbs "[strHDR]" "[strCHG]" "[strVAL]" "[blnFORCE]"
    * **Arguments** : 4, Required 3, Optional 1
-     * **"strHDR" - REQUIRED** - String, Target Header ("Section") of 'config.ini' file to modify
-     * **"strCHG" - REQUIRED** - String, Target String to insert into 'config.ini' file
-     * **"strVAL" - REQUIRED** - String, Target Value to insert into 'config.ini'
-     * **"blnFORCE" - OPTIONAL** - Boolean, Flag to force modify Value
+     * **"[strHDR]" - REQUIRED** - String, Target Header ("Section") of 'config.ini' file to modify
+     * **"[strCHG]" - REQUIRED** - String, Target String to insert into 'config.ini' file
+     * **"[strVAL]" - REQUIRED** - String, Target Value to insert into 'config.ini'
+     * **"[blnFORCE]" - OPTIONAL** - Boolean, Flag to force modify Value
 
 
  - **Use** : 
