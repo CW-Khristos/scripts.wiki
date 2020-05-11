@@ -11,18 +11,18 @@
  - **[LSVperm](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/LSVperm.vbs)**
    * LSVperm.vbs "[strLSV]" "[strUSR]" "[strPWD]" "[strOPT]"
    * **Arguments** : 4, Required 4
-     * **"strLSV" - REQUIRED** - String, Path to MSP Backups Local SpeedVault
-     * **"strUSR" - REQUIRED** - String, Username to  set ownership / lock permissions, should be RMMTech
+     * **"[strLSV]" - REQUIRED** - String, Path to MSP Backups Local SpeedVault
+     * **"[strUSR]" - REQUIRED** - String, Username to  set ownership / lock permissions, should be RMMTech
        * If Domain; you **MUST** pass the Domain as part of the username; ie. "domain\username"
-     * **"strPWD" - REQUIRED** - String, Target User Password for logon
-     * **"strOPT" - REQUIRED** - String, Target 'Local' / 'Domain' Logon
+     * **"[strPWD]" - REQUIRED** - String, Target User Password for logon
+     * **"[strOPT]" - REQUIRED** - String, Target 'Local' / 'Domain' Logon
 
 
  - **Use** : 
    * **Scheduled Task** : 
      * Create new "Scripting" scheduled task in N-Central, give the task a meaningful name
      * Set RMMTech credentials, select "**LSVperm**" for "**Repository Item**" field.
-     * Configure Arguments "**strLSV**" "**strUSR**" "**strPWD**" "**strOPT**" accordingly, replacing everything in quotes with the appropriate values for the customer's setup (use our RMMTech for "**strUSR**" and "**strPWD**").
+     * Configure Arguments "**[strLSV]**" "**[strUSR]**" "**[strPWD]**" "**[strOPT]**" accordingly, replacing everything in quotes with the appropriate values for the customer's setup (use our RMMTech for "**[strUSR]**" and "**[strPWD]**").
      * Select the devices to target for script execution, set an appropriate schedule ("**Now**" is default)
      * Make sure to adjust "**Execution Timeout**" to 6+ hours, the script will be busy reassigning permissions for the MSP Backup LSV destination folder and files. The size of the backups is a consideration for this time, it may need to be extended or it may be more efficient to create a new folder, removing the previous one. This will re-sync the LSV with new files, but will require far less time.
      * Set notifications as desired and run the scheduled task. Will write output to "**C:\temp\LSVperm.txt**"
