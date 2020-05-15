@@ -34,8 +34,9 @@ A brief overview of each script available can be found below, as well as link to
    - [MSP_Archive](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_Archive.vbs) | [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/Set_MSPArchive)
      - Configures MSP Backup Archive schedule via MSP Backup ClientTool.exe utility
    - [MSP_Config](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_Config.vbs) | [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/MSP_Config)
-   - [MSP_Filter](https://github.com/CW-Khristos/scripts/blob/dev/MSP%20Backups/MSP_Filter.vbs) | [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/MSP_Filter)
      - Allows for backend modification of MSP Backup 'config.ini' configuration file
+   - [MSP_Filter](https://github.com/CW-Khristos/scripts/blob/dev/MSP%20Backups/MSP_Filter.vbs) | [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/MSP_Filter)
+     - Allows for automated backend modification of MSP Backup Files & Folders inclusions and exclusions
    - [MSP_LSV](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/msp_lsv.vbs)
      - Uses the MSP Backup ClientTool.exe utility to export LSV settings.
    - [MSP_PostBackup](https://github.com/CW-Khristos/scripts/blob/dev/MSP%20Backups/msp_postbackup.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/14) | [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/Pre---Post-MSP-Backup-Scripts)
