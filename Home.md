@@ -31,9 +31,9 @@ A brief overview of each script available can be found below, as well as link to
  - **MSP Backups** : 
    - [LSVperm](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/LSVperm.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/10) | [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/LSVPerm)
      - Update MSP Backup service logon, restricts LSV permissions
-   - [MSP_Archive](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_Archive.vbs) | [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/Set_MSPArchive)
+   - [MSP_Archive](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_Archive.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/23) | [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/Set_MSPArchive)
      - Configures MSP Backup Archive schedule via MSP Backup ClientTool.exe utility
-   - [MSP_Config](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_Config.vbs) | [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/MSP_Config)
+   - [MSP_Config](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/MSP_Config.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/19) | [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/MSP_Config)
      - Allows for backend modification of MSP Backup 'config.ini' configuration file
    - [MSP_Filter](https://github.com/CW-Khristos/scripts/blob/dev/MSP%20Backups/MSP_Filter.vbs) | [Project](https://github.com/CW-Khristos/scripts/projects/21) | [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/MSP_Filter)
      - Allows for automated backend modification of MSP Backup Files & Folders inclusions and exclusions
