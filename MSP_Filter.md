@@ -1,4 +1,4 @@
-**MSP_Filter** - Designed to update the MSP Backup 'config.ini' file in a semi-automated fashion, currently can only add internal strings.
+**MSP_Filter - Requires Admin / Elevation to enumerate other User Folders** - Designed to update the MSP Backup 'config.ini' file in a semi-automated fashion, currently can only add internal strings.
  - **[MSP_Config Project](https://github.com/CW-Khristos/scripts/projects/19)**
  - **Current Validation** : **[Development](https://github.com/CW-Khristos/scripts/issues/67)**
  - **Current Branch** : **[dev](https://github.com/CW-Khristos/scripts/tree/dev) (Development)**
