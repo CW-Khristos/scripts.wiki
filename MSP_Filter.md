@@ -2,11 +2,14 @@
 
 Local Operation :
 [Inclusions](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/includes.txt)
+
 [Exclusions](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/filters.txt)
 
 Cloud Operation :
 [Inclusions](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/cloud_includes.txt)
+
 [Exclusions](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/cloud_filters.txt)
+
 
  - **[MSP_Filter Project](https://github.com/CW-Khristos/scripts/projects/21)**
  - **Current Validation** : **[Development](https://github.com/CW-Khristos/scripts/issues/76)**
