@@ -1,6 +1,6 @@
-**MSP_Filter - Requires Admin / Elevation to enumerate other User Folders** - Designed to update the MSP Backup 'config.ini' file in a semi-automated fashion, currently can only add internal strings.
- - **[MSP_Config Project](https://github.com/CW-Khristos/scripts/projects/19)**
- - **Current Validation** : **[Development](https://github.com/CW-Khristos/scripts/issues/67)**
+**MSP_Filter - Requires Admin / Elevation to enumerate other User Folders** - Designed to apply automated [Inclusions](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/includes.txt) and [Exclusions](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/filters.txt). Always start with a "Full" Selection of C: Drive.
+ - **[MSP_Filter Project](https://github.com/CW-Khristos/scripts/projects/21)**
+ - **Current Validation** : **[Development](https://github.com/CW-Khristos/scripts/issues/76)**
  - **Current Branch** : **[dev](https://github.com/CW-Khristos/scripts/tree/dev) (Development)**
 
 
