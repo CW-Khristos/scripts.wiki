@@ -1,7 +1,9 @@
 **MSP_Filter - Requires Admin / Elevation to enumerate other User Folders** - Designed to apply automated Inclusions and Exclusions. Always start with a "Full" Selection of C: Drive.
+
 Local Operation :
 [Inclusions](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/includes.txt)
 [Exclusions](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/filters.txt)
+
 Cloud Operation :
 [Inclusions](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/cloud_includes.txt)
 [Exclusions](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/cloud_filters.txt)
