@@ -5,7 +5,6 @@ Local Operation :
 [Exclusions](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/filters.txt)
 
 Cloud Operation :
-
 [Inclusions](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/cloud_includes.txt) - 
 [Exclusions](https://github.com/CW-Khristos/scripts/blob/master/MSP%20Backups/cloud_filters.txt)
 
