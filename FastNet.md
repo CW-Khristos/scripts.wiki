@@ -1,5 +1,5 @@
 **[FastNet](https://github.com/CW-Khristos/scripts/blob/master/fastnet.vbs)** - Automates download and execution of Fast SpeedTest CMD Utility, Will write logfile to "C:\temp\fastnet"
- - **Current Validation** : **[Development]**
+ - **Current Validation** : **[Validated]**
  - **Arguments** : None
  - **Use** : 
    * **Note** : Script will always run in a command prompt.
@@ -15,4 +15,5 @@
      * Run **Command Prompt as Admin**
        * Enter "**cscript.exe //nologo <path to script>\fastnet.vbs**"
  - **Automated Functions** : 
-   * Download and executes Fast SpeedTest CMD Utility, with logging
+   * Download and executes Ookla SpeedTest CLI Utility, with logging
+   * Captures ISP, Latency, Jitter, U/L, D/L, Packet Loss, and SpeedTest Result URL
