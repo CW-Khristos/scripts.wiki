@@ -90,4 +90,4 @@ A brief overview of each script available can be found below, as well as link to
    - WMI_Disk
      - Collects WMI Disk data, used as detailed report triggered by self-healing
    - [WMI_FIX_NORESTART](https://github.com/CW-Khristos/scripts/blob/master/WMI_FIX_NORESTART.vbs)
-   - [WMI_FIX_NORESTART](https://github.com/CW-Khristos/scripts/blob/master/WMI_FIX_RESTART.vbs)
+   - [WMI_FIX_RESTART](https://github.com/CW-Khristos/scripts/blob/master/WMI_FIX_RESTART.vbs)
