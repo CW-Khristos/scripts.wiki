@@ -1,10 +1,10 @@
-**[Disk_Usage](https://github.com/CW-Khristos/scripts/blob/master/disk_usage.vbs)** - Automates download and execution of X.Robot CMD Utility to perform analysis and reporting of disk usage, if no arguments are passed will write disk analysis to "C:\IT\Scripts"
+**[Disk_Usage](https://github.com/CW-Khristos/scripts/blob/master/disk_usage.vbs)** - Automates download and execution of X.Robot CMD Utility to perform analysis and reporting of disk usage, will write disk analysis to "C:\IT"
  - **Current Validation** : **[Validated]**
  - **Current Branch** : **[master](https://github.com/CW-Khristos/scripts/tree/master) (Validated)**
 
  - Disk_Usage.vbs "[strPATH]" "[strFORM]"
- - **Arguments** : 2, Optional 2
-     * **"[strPATH]" - OPTIONAL** - String, Path to save the X.Robot disk report to; defaults as "C:\IT\Scripts"
+ - **Arguments** : 2, Required 1, Optional 1
+     * **"[strPATH]" - REQUIRED** - String, Drive / Path to scan and analyze with X.Robot
      * **"[strFORM]" - OPTIONAL** - String, Format of X.Robot disk report; accepts "HTM", "CSV"; defaults as "HTM"
 
  - **Use** : 
