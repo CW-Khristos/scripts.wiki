@@ -20,9 +20,9 @@
      * Ensure script is not **blocked**;
        * If you see a button in the lower right labelled "**UnBlock**", click this button  to **unblock** the file.
      * Run **Command Prompt as Admin**
-       * Enter "**cscript.exe //nologo <path to script>\disk_usage.vbs**"
+       * Enter "**cscript.exe //nologo [path to script]\disk_usage.vbs**"
        * or
-       * Enter "**cscript.exe //nologo <path to script>\disk_usage.vbs "[strPATH]" "[strFORM]"**"
+       * Enter "**cscript.exe //nologo [path to script]\disk_usage.vbs "[strPATH]" "[strFORM]"**"
 
  - **Automated Functions** : 
    * Download and executes X.Robot CMD Utility
