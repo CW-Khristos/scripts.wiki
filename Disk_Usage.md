@@ -2,7 +2,7 @@
  - **Current Validation** : **[Validated]**
  - **Current Branch** : **[master](https://github.com/CW-Khristos/scripts/tree/master) (Validated)**
 
- - * Disk_Usage.vbs "[strPATH]" "[strFORM]"
+ - Disk_Usage.vbs "[strPATH]" "[strFORM]"
  - **Arguments** : 2, Optional 2
      * **"[strPATH]" - OPTIONAL** - String, Path to save the X.Robot disk report to; defaults as "C:\IT\Scripts"
      * **"[strFORM]" - OPTIONAL** - String, Format of X.Robot disk report; accepts "HTM", "CSV"; defaults as "HTM"
