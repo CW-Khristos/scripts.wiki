@@ -26,4 +26,4 @@
 
  - **Automated Functions** : 
    * Download and executes X.Robot CMD Utility
-   * Save X.Robot disk usage report as HTM or CSV file in specified path
+   * Save X.Robot disk usage report as HTM or CSV file in "C:\IT"
