@@ -1,8 +1,8 @@
 **[CClutter](https://github.com/CW-Khristos/scripts/blob/master/CClutter.vbs)** - Removes designated folders and contents, Will write logfile to "C:\temp\cclutter.txt"
  - **Current Validation** : **[Validated]**
  - **Arguments** : 2, Optional 2
-   * **"blnLOG" - OPTIONAL** - Boolean, **"true" / "false"** to write output to logfile
-   * **"strFOL" - OPTIONAL** - String, String to set target folder for cleanup
+   * **[blnLOG] - OPTIONAL** - Boolean, **"true" / "false"** to write output to logfile
+   * **[strFOL] - OPTIONAL** - String, String to set target folder for cleanup
  - **Use** : 
    * **Note** : Script will always run in a command prompt.
    * **Note** : Integrated into Self-Healing options for Server, Workstation, and Laptop service templates.
