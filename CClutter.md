@@ -1,13 +1,17 @@
 **[CClutter](https://github.com/CW-Khristos/scripts/blob/master/CClutter.vbs)** - Removes designated folders and contents, Will write logfile to "C:\temp\cclutter.txt"
  - **Current Validation** : **[Validated]**
- - **Arguments** : 1, Optional 1
+ - **Arguments** : 2, Optional 2
    * **"blnLOG" - OPTIONAL** - Boolean, **"true" / "false"** to write output to logfile
+   * **"strFOL" - OPTIONAL** - String, String to set target folder for cleanup
  - **Use** : 
    * **Note** : Script will always run in a command prompt.
    * **Note** : Integrated into Self-Healing options for Server, Workstation, and Laptop service templates.
    * **Scheduled Task** : 
      * Create new "Scripting" scheduled task in N-Central, give the task a meaningful name
      * Set administrative credentials if needed. Select "**CClutter**" for "**Repository Item**" field.
+     * **REQUIRED** - Set optional parameter values as desired
+       * Parameters are optional; if you do not wish to create a logfile or target a specific folder delete all parameters after "CClutter.vbs"
+       * Otherwise; set **[blnLOG]** and **[strFOL]** in Command Line Parameters field, if you do not wish to target a specific folder **only** pass the first parameter 'blnLOG'
      * Select the devices to target for script execution, set an appropriate schedule ("**Now**" is default)
      * Make sure to adjust "**Execution Timeout**" to 4+ hours, the script is fully automated and will recursively search target directories attempting to delete files and sub-folders.
      * Set notifications as desired and run the scheduled task. Will write output to "**C:\temp\cclutter.txt**", if enabled.
@@ -16,7 +20,7 @@
      * Ensure script is not **blocked**;
        * If you see a button in the lower right labelled "**UnBlock**", click this button  to **unblock** the file.
      * Run **Command Prompt as Admin**
-       * Enter "**cscript.exe //nologo <path to script>\cclutter.vbs "true / false"**"
+       * Enter "**cscript.exe //nologo [path to script]\cclutter.vbs "[blnLOG]" "[strFOL]"**"
  - **Automated Functions** : 
    * Attempts to delete files from targeted directories
  - **Directories Targeted** : 
