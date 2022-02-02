@@ -1,8 +1,9 @@
 ***
-## **Re-Agent** - Designed to automate download and install of CW Windows Agent software.
+## **Re-Agent**
  - **[Re-Agent Project](https://github.com/CW-Khristos/CW_MSI/projects/1)**
- - **Current Validation** : **[Validated](https://github.com/CW-Khristos/CW_MSI/pull/20)**
- - **Current Branch** : **[master](https://github.com/CW-Khristos/CW_MSI/tree/master) (Validated)**
+ - **Current Validation : [Validated](https://github.com/CW-Khristos/CW_MSI/pull/20)**
+ - **Current Branch : [master](https://github.com/CW-Khristos/CW_MSI/tree/master) (Validated)**
+ - Designed to automate download and install of CW Windows Agent software
 ***
 ## **Script Details :**
   * **[Re-Agent - .EXE Method](https://github.com/CW-Khristos/CW_MSI/blob/master/exe_reagent.vbs)**
