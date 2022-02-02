@@ -1,8 +1,9 @@
 ***
-## **CClutter** - Removes designated folders and contents, Will write logfile to "C:\temp\cclutter.txt"
+## **CClutter**
   * **[CClutter Project](https://github.com/CW-Khristos/scripts/projects/20)**
   * **Current Validation : [Validated](https://github.com/CW-Khristos/scripts/issues/77)**
   * **Current Branch : [master](https://github.com/CW-Khristos/CW_MSI/tree/master) (Validated)**
+  * Removes designated folders and contents, Will write logfile to "C:\temp\cclutter.txt"
 ***
 ## **Script Details :**
   * **[CClutter](https://github.com/CW-Khristos/scripts/blob/master/CClutter.vbs)**
