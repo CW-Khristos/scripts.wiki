@@ -21,8 +21,13 @@
      * Create new "Scripting" scheduled task in N-Central, give the task a meaningful name
      * Set administrative credentials if needed. Select "**CClutter**" for "**Repository Item**" field.
      * **REQUIRED** - Set optional parameter values as desired
-       * Parameters are optional; if you do not wish to create a logfile or target a specific folder delete all parameters after "CClutter.vbs"
-       * Otherwise; set **[blnLOG]** and **[strFOL]** in "**Command Line Parameters**" field, if you do not wish to target a specific folder **only** pass the first parameter **[blnLOG]**
+       * **Parameters are optional**
+       * If you do not wish to create a logfile or target a specific folder delete all parameters after "CClutter.vbs"
+         * `CClutter.vbs`
+       * Otherwise; set **[blnLOG]** and **[strFOL]** in "**Command Line Parameters**" field
+         * `CClutter.vbs "true" "c:\IT"`
+       * If you do not wish to target a specific folder **only** pass the first parameter **[blnLOG]**
+         * `CClutter.vbs "true"` or `CClutter.vbs "false"`
      * Select the devices to target for script execution, set an appropriate schedule ("**Now**" is default)
      * Make sure to adjust "**Execution Timeout**" to 4+ hours, the script is fully automated and will recursively search target directories attempting to delete files and sub-folders.
      * Set notifications as desired and run the scheduled task. Will write output to "**C:\temp\cclutter.txt**", if enabled.
