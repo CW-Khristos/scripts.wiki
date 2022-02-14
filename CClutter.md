@@ -7,7 +7,7 @@
 ***
 ## **Script Details :**
   * **[CClutter](https://github.com/CW-Khristos/scripts/blob/master/CClutter.vbs)**
-  * **Command :** CClutter.vbs "[blnLOG]" "[strFOL]"
+  * **Command :** `cscript.exe CClutter.vbs "[blnLOG]" "[strFOL]"`
   * **Arguments :** 2, Optional 2
     * **[blnLOG] - OPTIONAL** - Boolean, **"true" / "false"** to write output to logfile
     * **[strFOL] - OPTIONAL** - String, String to set target folder for cleanup
