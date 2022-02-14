@@ -12,12 +12,12 @@
     * **[blnLOG] - OPTIONAL** - Boolean, **"true" / "false"** to write output to logfile
     * **[strFOL] - OPTIONAL** - String, String to set target folder for cleanup
 ***
-## **Use : **
+## **Use :**
    ```
    Note : Script will always run in a command prompt.
    Note : Integrated into Self-Healing options for Server, Workstation, and Laptop service templates.
    ```
-   * **Scheduled Task : **
+   * **Scheduled Task :**
      * Create new "Scripting" scheduled task in N-Central, give the task a meaningful name
      * Set administrative credentials if needed. Select "**CClutter**" for "**Repository Item**" field.
      * **REQUIRED** - Set optional parameter values as desired
@@ -32,7 +32,7 @@
      * Make sure to adjust "**Execution Timeout**" to 4+ hours, the script is fully automated and will recursively search target directories attempting to delete files and sub-folders.
      * Set notifications as desired and run the scheduled task. Will write output to "**C:\temp\cclutter.txt**", if enabled.
 
-   * **Command Prompt : **
+   * **Command Prompt :**
      * Right-Click **cclutter.vbs**, select "**Properties**"
      * Ensure script is not **blocked**;
        * If you see a button in the lower right labelled "**UnBlock**", click this button  to **unblock** the file.
