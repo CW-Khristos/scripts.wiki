@@ -14,7 +14,7 @@ A brief overview of each script available can be found below, as well as link to
      - Archive with NRC AV Defender Uninstall and "RunMe_AVD_Removal" script.
    - [powerCFG](https://github.com/CW-Khristos/scripts/blob/master/powerCFG.vbs)
      - Turn Hibernation On / Off and set High Perf Power Plan
-   - [qSMART](https://github.com/CW-Khristos/scripts/blob/master/qsmart.vbs)
+   - [qSMART](https://github.com/CW-Khristos/scripts/SMART/blob/master/qsmart.vbs)
      - Query Drive SMART Attributes
    - [Re-Agent](https://github.com/CW-Khristos/CW_MSI/blob/master/reagent.vbs) | [Project](https://github.com/CW-Khristos/CW_MSI/projects/1) | [KB / Wiki](https://github.com/CW-Khristos/scripts/wiki/Re-Agent)
      - Automates download and install of CW Windows Agent
